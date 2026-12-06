@@ -13,7 +13,8 @@ FROM quay.io/fedora-ostree-desktops/sway-atomic:45.20261206.0
 
 # ... and so on, here are more base images
 # Universal Blue Images: https://github.com/orgs/ublue-os/packages
-# Fedora base image: quay.io/fedora/fedora-bootc:44
+FROM quay.io/fedora/fedora-bootc:44
+FROM quay.io/fedora-ostree-desktops/sway-atomic:45.20261206.0
 # CentOS base images: quay.io/centos-bootc/centos-bootc:stream10
 
 ### [IM]MUTABLE /opt
