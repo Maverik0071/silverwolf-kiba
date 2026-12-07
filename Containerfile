@@ -10,11 +10,13 @@ COPY system_files /system_files
 # FROM ghcr.io/ublue-os/aurora:stable
 # FROM ghcr.io/ublue-os/bluefin-nvidia-open:stable
 #FROM quay.io/fedora-ostree-desktops/sway-atomic:45.20261206.0
+FROM ghcr.io/wayblueorg/$IMAGE_NAME:latest
+
 
 # ... and so on, here are more base images
 # Universal Blue Images: https://github.com/orgs/ublue-os/packages
 FROM quay.io/fedora/fedora-bootc:44
-FROM quay.io/fedora-ostree-desktops/sway-atomic:45.20261206.0
+# FROM quay.io/fedora-ostree-desktops/sway-atomic:45.20261206.0
 # CentOS base images: quay.io/centos-bootc/centos-bootc:stream10
 
 ### [IM]MUTABLE /opt
