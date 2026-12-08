@@ -11,7 +11,7 @@ COPY system_files /system_files
 # FROM ghcr.io/ublue-os/bluefin-nvidia-open:stable
 #FROM quay.io/fedora-ostree-desktops/sway-atomic:45.20261206.0
 FROM ghcr.io/wayblueorg/sway:latest
-FROM ghcr.io/secureblue/sericea-main-hardened:20261208-45-uki
+# FROM ghcr.io/secureblue/sericea-main-hardened:20261208-45-uki
 
 
 # ... and so on, here are more base images
